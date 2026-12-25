@@ -1,7 +1,5 @@
 # E-Commerce Financial Model & Multi-Entity Cash Reconciliation (Excel Case Study)
 
-![E-Commerce Financial Model & Cash Reconciliation Cover](./E-commerce%20Financial%20Model%20Dashboard_2.png)
-
 > **Live Workbook:** [Download the complete 6-tab Excel Model (.xlsx)](./Apex_Holdings_NovaDesk_Financial_Model_Portfolio_FINAL_v2.xlsx)  
 > *Note: Entity and supplier names (`Apex Holdings LLC` & `NovaDesk Commerce LLC`) are anonymized to protect proprietary business data.*
 
@@ -38,13 +36,13 @@ A fully dynamic, 100% formula-driven Microsoft Excel workbook built for a two-en
 ## Visual Walkthrough
 
 ### 01 | Executive Dashboard & KPI Overview
-![Executive Dashboard](./01_Executive_Dashboard.jpg)
+![Executive Dashboard](./01_Executive_Dashboard.png)
 
 ### 02 | SKU Unit Economics & Pricing Sensitivity
 ![SKU Unit Economics & Pricing Sensitivity](./02_Unit_Economics_Pricing.png)
 
 ### 03 | Multi-Entity Bank Cash Reconciliation ($0.00 Variance)
-![Multi-Entity Cash Reconciliation](./03_Multi_Entity_Cash_Recon.jpg)
+![Multi-Entity Cash Reconciliation](./03_Multi_Entity_Cash_Recon.png)
 
 ### 04 | Procurement & Off-Bank Expense Audit
 ![Procurement & Off-Bank Audit](./04_Procurement_OffBank_Audit.png)
