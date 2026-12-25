@@ -1,6 +1,6 @@
 # E-Commerce Financial Model & Multi-Entity Cash Reconciliation (Excel Case Study)
 
-> **Live Workbook:** [Download the complete 6-tab Excel Model (.xlsx)](./Apex_Holdings_NovaDesk_Financial_Model_Portfolio_FINAL_v2.xlsx)  
+> **Live Workbook:** [Download the complete 6-tab Excel Model (.xlsx)](./Apex_Holdings_NovaDesk_Financial_Model_Portfolio_3.xlsx)  
 > *Note: Entity and supplier names (`Apex Holdings LLC` & `NovaDesk Commerce LLC`) are anonymized to protect proprietary business data.*
 
 ---
